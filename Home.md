@@ -16,3 +16,4 @@ rsslay it's a **relay that creates virtual nostr profiles for each RSS feed subm
 - Containerized app.
 - Quick deploy to [Railway](https://railway.app/) and [Fly.io](https://fly.io/).
 - API to programmatically create and retrieve feed profiles.
+- Checking for opened connections and updating them with newer entries.
