@@ -1,16 +1,14 @@
-# Welcome to the rsslay wiki!
-
 rsslay it's a **relay that creates virtual nostr profiles for each RSS feed submitted**.
 
-## What is rsslay?
+# What is rsslay?
 - A Nostr relay implementation based on [relayer](https://github.com/fiatjaf/relayer/) by [fiatjaf](https://fiatjaf.com).
 - Doesn't accept any events, only emits them.
 - Does so by manually reading and parsing RSS feeds.
 
-## What is **not** rsslay
+# What is **not** rsslay
 - A relay where you can publish events with any client (you can only read).
 
-## Features
+# Features
 - Advanced parsing of RSS feeds to Nostr profiles (with improved parsing for [Nitter](https://nitter.net/about) feeds and different encodings).
 - Propagation of events from RSS feeds to other relays.
 - Scalable solution with LiteFS and SQLite.
