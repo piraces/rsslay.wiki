@@ -1,5 +1,3 @@
-# Running the project
-
 Building and running rsslay its easy and there are several options to do so!
 The options are the following:
 - From source
@@ -7,13 +5,13 @@ The options are the following:
   - Pulling the image from [Docker Hub](https://hub.docker.com/repository/docker/piraces/rsslay/general) or [GitHub packages](https://github.com/piraces/rsslay/pkgs/container/rsslay)
   - Building the image from source
 
-## Running the relay from the source
+# Running the relay from the source
 
-### Requirements
+## Requirements
 - It's necessary to have gcc due to CGO ([more info](https://gcc.gnu.org/install/specific.html))
 - Go v1.20.0
 
-### Build & run
+## Build & run
 1. Clone this repository (or fork it).
 2. Set the `SECRET` environment variable (a random string to be used to generate virtual private keys).
 3. Set the following flags (may differ per environment):
@@ -35,7 +33,7 @@ The options are the following:
 
 _**Note:** it will create a local database file to store the currently known RSS feed URLs._
 
-### Environment variables used
+## Environment variables used
 - `SECRET`: **mandatory**, a random string to be used to generate virtual private keys.
 - `DB_DIR`: path with filename where the database should be created, defaults to `.\db\rsslay.sqlite`.
 - `DEFAULT_PROFILE_PICTURE_URL`: default profile picture URL for feeds that don't have an image.
@@ -49,14 +47,14 @@ _**Note:** it will create a local database file to store the currently known RSS
 - `OWNER_PUBLIC_KEY`: public key to show at the `/.well-known/nostr.json` endpoint by default mapped as the domain owner (`_@[MAIN_DOMAIN_NAME]` where `MAIN_DOMAIN_NAME` is the environment variable)
 - `MAX_SUBROUTINES`: maximum number to maintain in order to replay events to other relays (to prevent crash, default 20)
 
-## Running with Docker
+# Running with Docker
 
 The Docker image for this project is published in [GitHub Packages](https://github.com/piraces/rsslay/pkgs/container/rsslay) and [Docker Hub](https://hub.docker.com/r/piraces/rsslay), so you can directly
 pull the image from that feeds.
 
 Nevertheless, you can always use the git repository and its source code to build and run it by yourself.
 
-### From the published releases
+## From the published releases
 
 1. Pull the image from GitHub or Docker Hub (both are the same):
    ```shell
@@ -78,7 +76,7 @@ Nevertheless, you can always use the git repository and its source code to build
    ```
 4. Now you can access the instance in `localhost:8080` (or other port you choose).
 
-### Directly from the repository
+## Directly from the repository
 
 _**Note:** you can skip step 2 and 3 from below and directly go and run:_
 ```shell
