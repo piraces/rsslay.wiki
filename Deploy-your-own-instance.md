@@ -31,6 +31,10 @@ The requisites are the following:
 
 You are done! And you can scale your app simply following [this steps](https://fly.io/docs/litefs/example/#scaling-up-your-app)!
 
-# Other deploys based in Docker
+# Deploy with Docker
 
 Checkout the Docker image in [Docker Hub](https://hub.docker.com/r/piraces/rsslay) or [GitHub Packages](https://github.com/piraces/rsslay/pkgs/container/rsslay) set [the required environment variables](https://github.com/piraces/rsslay/wiki/Running-the-project#environment-variables-used), and run in your preferred platform (self-hosted, cloud-based, etc.)
+
+# Standalone deploy
+
+Checkout the [build from source instructions](https://github.com/piraces/rsslay/wiki/Running-the-project#running-the-relay-from-the-source), set [the required environment variables](https://github.com/piraces/rsslay/wiki/Running-the-project#environment-variables-used) and run the binary!
