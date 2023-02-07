@@ -1,5 +1,3 @@
-# API
-
 `rsslay` exposes an API to work with it programmatically, so you can automate feed creation and retrieval.
 The following operations are available:
 
