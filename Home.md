@@ -1,5 +1,10 @@
 rsslay it's a **relay that creates virtual nostr profiles for each RSS feed submitted**.
 
+Checkout the **working relay: `wss://rsslay.nostr.moe`**.
+
+Frontend available in **[rsslay.nostr.moe](https://rsslay.nostr.moe).**
+
+
 # What is rsslay?
 - A Nostr relay implementation based on [relayer](https://github.com/fiatjaf/relayer/) by [fiatjaf](https://fiatjaf.com).
 - Doesn't accept any events, only emits them.
