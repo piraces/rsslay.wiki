@@ -46,6 +46,8 @@ _**Note:** it will create a local database file to store the currently known RSS
 - `MAIN_DOMAIN_NAME`: main domain name where this relay will be available (only for NIP-05 purposes if enabled with `ENABLE_AUTO_NIP05_REGISTRATION`)
 - `OWNER_PUBLIC_KEY`: public key to show at the `/.well-known/nostr.json` endpoint by default mapped as the domain owner (`_@[MAIN_DOMAIN_NAME]` where `MAIN_DOMAIN_NAME` is the environment variable)
 - `MAX_SUBROUTINES`: maximum number to maintain in order to replay events to other relays (to prevent crash, default 20)
+- `INFO_RELAY_NAME`: relay name to inform for [NIP-11](https://github.com/nostr-protocol/nips/blob/master/11.md) requests (defaults to "rsslay")
+- `INFO_CONTACT`: contact URI (schemes `mailto` or `https` to provide users with a means of contact) to inform for [NIP-11](https://github.com/nostr-protocol/nips/blob/master/11.md) requests (defaults to "~")
 
 # Running with Docker
 
