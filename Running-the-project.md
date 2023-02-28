@@ -48,7 +48,7 @@ _**Note:** it will create a local database file to store the currently known RSS
 - `MAX_SUBROUTINES`: maximum number to maintain in order to replay events to other relays (to prevent crash, default 20)
 - `INFO_RELAY_NAME`: relay name to inform for [NIP-11](https://github.com/nostr-protocol/nips/blob/master/11.md) requests (defaults to "rsslay")
 - `INFO_CONTACT`: contact URI (schemes `mailto` or `https` to provide users with a means of contact) to inform for [NIP-11](https://github.com/nostr-protocol/nips/blob/master/11.md) requests (defaults to "~")
-- `MAX_CONTENT_LENGTH`: maximum number of characters to limit the description to (defaults to 250 characters max, not counting title, links and comments link). It is recommended to not exceed 15.000 characters due to some known relays defaults (which may vary by relay operators configurations).
+- `MAX_CONTENT_LENGTH`: maximum number of characters to limit the description to (defaults to 250 characters max, not counting title, links and comments link). It is recommended to not exceed 15.000 characters due to some known relays defaults (which may vary by relay operators configurations). See [this issue comment](https://github.com/piraces/rsslay/issues/26#issuecomment-1448493177).
 
 # Running with Docker
 
