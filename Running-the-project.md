@@ -49,6 +49,7 @@ _**Note:** it will create a local database file to store the currently known RSS
 - `INFO_RELAY_NAME`: relay name to inform for [NIP-11](https://github.com/nostr-protocol/nips/blob/master/11.md) requests (defaults to "rsslay")
 - `INFO_CONTACT`: contact URI (schemes `mailto` or `https` to provide users with a means of contact) to inform for [NIP-11](https://github.com/nostr-protocol/nips/blob/master/11.md) requests (defaults to "~")
 - `MAX_CONTENT_LENGTH`: maximum number of characters to limit the description to (defaults to 250 characters max, not counting title, links and comments link). It is recommended to not exceed 15.000 characters due to some known relays defaults (which may vary by relay operators configurations). See [this issue comment](https://github.com/piraces/rsslay/issues/26#issuecomment-1448493177).
+- `LOG_LEVEL`: minimum log level to show in the console output when running the project. Must be a string with a value of the following: "DEBUG", "INFO", "WARN", "ERROR", "FATAL". Levels are organised from more verbose (less relevant/severe) to less verbose (more relevant/severe). It's implemented with [`hashicorp/logutils`](https://github.com/hashicorp/logutils) see its README for more technical information.
 
 # Running with Docker
 
