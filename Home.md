@@ -15,7 +15,7 @@ Frontend available in **[rsslay.nostr.moe](https://rsslay.nostr.moe).**
 
 # Features
 - Advanced parsing of RSS feeds to Nostr profiles (with improved parsing for [Nitter](https://nitter.net/about) feeds and different encodings).
-- Propagation of events from RSS feeds to other relays.
+- Propagation of events from RSS feeds to other relays of confidence (used as *mirror relays* to attempt to make the events and the profile more reachable). May not be needed in a near future 😃
 - Scalable solution with LiteFS and SQLite.
 - Automatic [NIP-05](https://github.com/nostr-protocol/nips/blob/master/05.md) registrations for all created profiles (based on the current domain and using the feed URL).
 - Containerized app.
