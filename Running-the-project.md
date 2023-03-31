@@ -51,6 +51,7 @@ _**Note:** it will create a local database file to store the currently known RSS
 - `MAX_CONTENT_LENGTH`: maximum number of characters to limit the description to (defaults to 250 characters max, not counting title, links and comments link). It is recommended to not exceed 15.000 characters due to some known relays defaults (which may vary by relay operators configurations). See [this issue comment](https://github.com/piraces/rsslay/issues/26#issuecomment-1448493177).
 - `LOG_LEVEL`: minimum log level to show in the console output when running the project. Must be a string with a value of the following: "DEBUG", "INFO", "WARN", "ERROR", "FATAL". Levels are organised from more verbose (less relevant/severe) to less verbose (more relevant/severe). It's implemented with [`hashicorp/logutils`](https://github.com/hashicorp/logutils) see its README for more technical information.
 - `DELETE_FAILING_FEEDS`: set to `true` to delete from the database when a feed is detected invalid or not reachable during parsing (default `false`).
+- `NITTER_INSTANCES`: set of comma separated hostnames that hosts [Nitter](https://github.com/zedeus/nitter) instances to pull feeds from if one instance fails (like a pool of instances).
 
 # Running with Docker
 
