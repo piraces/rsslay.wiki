@@ -16,6 +16,7 @@ The requisites are the following:
 - An app instance previously created.
 - A volume to handle the database files between deployments, restarts and others.
 - (Optional) a custom domain of our own that we can set a CNAME record to and avoid using the default domain.
+- (Optional) a [Redis by Upstash](https://fly.io/docs/reference/redis/) instance for high-availability cache and improved performance.
 
 ## Setting up the app
 
@@ -30,6 +31,7 @@ The requisites are the following:
 9. **Optional:** [set up a workflow in GitHub to automatically deploy your app](https://fly.io/docs/app-guides/continuous-deployment-with-github-actions/) like in this repo.
 
 You are done! And you can scale your app simply following [this steps](https://fly.io/docs/litefs/example/#scaling-up-your-app)!
+If you scale, consider deploying a [Redis by Upstash](https://fly.io/docs/reference/redis/) instance for high-availability cache and improved performance.
 
 # Deploy with Docker
 
