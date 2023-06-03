@@ -23,3 +23,4 @@ Frontend available in **[rsslay.nostr.moe](https://rsslay.nostr.moe).**
 - API to programmatically create and retrieve feed profiles.
 - Checking for opened connections and updating them with newer entries.
 - Nice UI made with [Bulma CSS](https://bulma.io/) and using [Font Awesome icons](https://fontawesome.com/).
+- Caching (in-memory or with Redis) enabled by default to improve performance.
